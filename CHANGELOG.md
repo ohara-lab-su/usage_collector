@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## v0.0.2 (2026-12-22)
+
+- Exposed the installed distribution version through the package
+  `__version__` and `version.py`'s `version()`. Manage the version in
+  pyproject.toml.
+  <!-- modified by Kengo NAKADA (kengo.nakada@gmail.com) -->
+
 ## 0.0.1 — 分離構成の修正（2026-11-10）
 
 - 既存の `install scripts`、`install collect`、`install plot`、`run collect`、`run plot` を維持。
