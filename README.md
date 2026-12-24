@@ -85,3 +85,5 @@ See [English docs](docs/en/index.md), [installation](docs/en/installation.md), [
 ## Author
 
 K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
+
+K.OHARA (ohara@mat.shimane-u.ac.jp)
