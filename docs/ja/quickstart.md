@@ -13,9 +13,9 @@ python scripts/plot.py --data data
 
 ```bash
 python scripts/collect.py --source ga4 --ga4-days 3 --output data
-python scripts/plot.py --data data --fetch --repository . --branch data
+python scripts/plot.py --fetch --branch data --data fetched
 ```
 
-`--fetch` はGitリポジトリのdataブランチからCSVを取り込みます。Git同期を使わずローカルCSVを直接表示することもできます。
+`--fetch` は同名ファイルを上書きするため、例では保存先を `fetched/` に分けています。GitリポジトリのdataブランチからCSVを取り込みます。Git同期を使わずローカルCSVを直接表示することもできます。
 
-`usage_collector install collect` / `install plot` は個別の編集可能スクリプトをコピーします。`usage_collector run collect --source pypi` は同梱スクリプトを一時実行します。
+`usage_collector install collect` / `install plot` は個別の編集可能スクリプトをコピーします。`usage_collector run collect --source pypi --config scripts/settings.yml` は同梱スクリプトを一時実行します。
