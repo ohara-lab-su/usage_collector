@@ -382,4 +382,5 @@ GUI拡張では `AnalyticsApplication(history).create_window("ga4")` でウィ�
 installation
 quickstart
 api
+自動生成 API 一覧 </autoapi/index>
 ```
