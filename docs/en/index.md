@@ -107,7 +107,7 @@ require no credentials. Each report has its own file under `data/pypi/`.
 
 | Report | Grouping |
 |---|---|
-| `overall.csv` | Daily counts with and without mirrors |
+| `overall.csv` | Daily counts by category (`with_mirrors` and `without_mirrors`) |
 | `python_major.csv` | Major Python version |
 | `python_minor.csv` | Minor Python version |
 | `system.csv` | Operating system |
