@@ -121,6 +121,7 @@ The update key is date, package and category. Select `without_mirrors` for
 counts excluding mirrors. Adding both categories double counts downloads.
 The collector returns the number of rows fetched. An HTTP error interrupts
 the current report before it is written. Earlier reports remain updated.
+The HTTP client propagates the error through `raise_for_status()`.
 The default collector does not retry the request.
 
 ## GA4 credentials and reports
@@ -263,6 +264,15 @@ After renaming an operations repository, verify the library installation
 source, secrets, variables and first run. Renaming alone does not require
 a new service account when using a JSON key. The public repository needs
 no access token for the private repository.
+
+### After renaming the data repository
+
+If you renamed the repository containing scheduled jobs to
+`usage_collector_data`, point the installation step at the public
+`usage_collector` library. An existing service account authenticated
+with a JSON key in GitHub Secrets can continue to serve the private job.
+Check its Secrets, Variables and the next workflow run in the renamed
+repository. The public library needs no access token for the private data.
 
 ## Download private history
 
