@@ -348,7 +348,7 @@ GUI拡張では `AnalyticsApplication(history).create_window("ga4")` でウィ�
 
 `src/usage_collector/scripts/collect.py` と `plot.py` が編集可能な単体実行スクリプトの正本です。`usage_collector install collect` / `install plot` は単体実行スクリプトを配布し、`install scripts` は非公開運用リポジトリ向けの別の編集可能なスクリプトを配布します。`templates/` には設定とActionsの雛形だけを置きます。インストール後に利用者がスクリプトを編集してもライブラリ本体には影響しません。
 
-詳細は [日本語ドキュメント](docs/ja/index.md)、[English documentation](docs/en/index.md)、[導入](docs/ja/installation.md)、[クイックスタート](docs/ja/quickstart.md)、[API](docs/ja/api.md) を参照してください。
+詳細は [日本語ドキュメント](index.md)、[English documentation](../en/index.md)、[導入](installation.md)、[クイックスタート](quickstart.md)、[API](api.md) を参照してください。
 
 
 [導入](installation.md) · [クイックスタート](quickstart.md) · [API](api.md) · [English](../en/index.md)
