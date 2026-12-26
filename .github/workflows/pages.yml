@@ -11,10 +11,7 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,13 +20,20 @@ jobs:
           python-version: '3.11'
       - name: Install dependencies
         run: |
-          python -m pip install -e .
-          python -m pip install 'sphinx>=7' 'myst-parser>=2' 'sphinx-rtd-theme>=2'
+          python -m pip install 'sphinx>=7' 'myst-parser>=2' 'sphinx-rtd-theme>=2' sphinx-autoapi
       - name: Build Sphinx documentation
         run: bash docs/build.sh
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs/_build/html
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4

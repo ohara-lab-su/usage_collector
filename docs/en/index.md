@@ -343,4 +343,5 @@ See [English docs](index.md), [installation](installation.md), [quick start](qui
 installation
 quickstart
 api
+API reference </autoapi/index>
 ```
