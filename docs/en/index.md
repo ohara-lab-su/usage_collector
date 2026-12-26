@@ -80,7 +80,7 @@ Keep `usage_collector` public and `usage_collector_data` private. In the private
 
 The CSV schema currently does not include GA4 property ID, so multiple properties must use separate data directories. Git sync requires an accessible repository and remote and may require local troubleshooting. PyPI Stats is an external service with rate limits and possible reporting delays. `0.0.1` denotes pre-release status.
 
-See [English docs](docs/en/index.md), [installation](docs/en/installation.md), [quick start](docs/en/quickstart.md), [API reference](docs/en/api.md), and [Japanese README](README.ja.md).
+See [English docs](index.md), [installation](installation.md), [quick start](quickstart.md), [API reference](api.md), and [Japanese README](https://github.com/ohara-lab-su/usage_collector/blob/main/README.ja.md).
 
 
 [Installation](installation.md) · [Quick start](quickstart.md) · [API](api.md) · [日本語](../ja/index.md)
